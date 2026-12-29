@@ -1,0 +1,797 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 658" width="1100" height="658">
+<title>Ibrahim Alemi · 25 contributions on 11 days · GitHub's yearly calendar ending 2026-12-30</title>
+<style>
+svg{--bg:#101116;--fg:#fcf7ef;--muted:#b2b2be;--line:#30313b;--base:#272934;--edge:#171921;--orange:#ff6843;--snake:#54eddb}
+@media(prefers-color-scheme:light){svg{--bg:#f5f4f0;--fg:#15151a;--muted:#52535c;--line:#d6d4cf;--base:#deddd8;--edge:#bcbab7;--orange:#c23a15;--snake:#00776e}}
+text{font:600 19px monospace;fill:var(--muted)}
+.label{letter-spacing:2px;fill:var(--orange)}
+.number{font:700 49px Arial,sans-serif;fill:var(--fg)}
+.segment{fill:var(--snake)}
+@media(prefers-reduced-motion:no-preference){
+@keyframes slither{0.000%{transform:translate(72.0px,542px)}1.099%{transform:translate(90.1px,542px)}2.198%{transform:translate(108.2px,542px)}3.297%{transform:translate(126.2px,542px)}4.396%{transform:translate(144.3px,542px)}5.495%{transform:translate(162.4px,542px)}6.593%{transform:translate(180.5px,542px)}7.692%{transform:translate(198.5px,542px)}8.791%{transform:translate(216.6px,542px)}9.890%{transform:translate(234.7px,542px)}10.989%{transform:translate(252.8px,542px)}12.088%{transform:translate(270.8px,542px)}13.187%{transform:translate(288.9px,542px)}14.286%{transform:translate(307.0px,542px)}15.385%{transform:translate(325.1px,542px)}16.484%{transform:translate(343.1px,542px)}17.582%{transform:translate(361.2px,542px)}18.681%{transform:translate(379.3px,542px)}19.780%{transform:translate(397.4px,542px)}20.879%{transform:translate(415.4px,542px)}21.978%{transform:translate(433.5px,542px)}23.077%{transform:translate(451.6px,542px)}24.176%{transform:translate(469.7px,542px)}25.275%{transform:translate(487.7px,542px)}26.374%{transform:translate(505.8px,542px)}27.473%{transform:translate(523.9px,542px)}28.571%{transform:translate(542.0px,542px)}29.670%{transform:translate(560.0px,542px)}30.769%{transform:translate(578.1px,542px)}31.868%{transform:translate(596.2px,542px)}32.967%{transform:translate(614.3px,542px)}34.066%{transform:translate(632.3px,542px)}35.165%{transform:translate(650.4px,542px)}36.264%{transform:translate(668.5px,542px)}37.363%{transform:translate(686.6px,542px)}38.462%{transform:translate(704.6px,542px)}39.560%{transform:translate(704.6px,560px)}40.659%{transform:translate(704.6px,578px)}41.758%{transform:translate(704.6px,596px)}42.857%{transform:translate(722.7px,596px)}43.956%{transform:translate(722.7px,578px)}45.055%{transform:translate(722.7px,560px)}46.154%{transform:translate(722.7px,542px)}47.253%{transform:translate(722.7px,524px)}48.352%{transform:translate(722.7px,506px)}49.451%{transform:translate(722.7px,488px)}50.549%{transform:translate(740.8px,488px)}51.648%{transform:translate(758.9px,488px)}52.747%{transform:translate(758.9px,506px)}53.846%{transform:translate(758.9px,524px)}54.945%{transform:translate(758.9px,542px)}56.044%{transform:translate(758.9px,560px)}57.143%{transform:translate(758.9px,578px)}58.242%{transform:translate(758.9px,596px)}59.341%{transform:translate(776.9px,596px)}60.440%{transform:translate(776.9px,578px)}61.538%{transform:translate(776.9px,560px)}62.637%{transform:translate(776.9px,542px)}63.736%{transform:translate(776.9px,524px)}64.835%{transform:translate(776.9px,506px)}65.934%{transform:translate(776.9px,488px)}67.033%{transform:translate(795.0px,488px)}68.132%{transform:translate(813.1px,488px)}69.231%{transform:translate(831.2px,488px)}70.330%{transform:translate(849.2px,488px)}71.429%{transform:translate(867.3px,488px)}72.527%{transform:translate(885.4px,488px)}73.626%{transform:translate(903.5px,488px)}74.725%{transform:translate(921.5px,488px)}75.824%{transform:translate(939.6px,488px)}76.923%{transform:translate(957.7px,488px)}78.022%{transform:translate(975.8px,488px)}79.121%{transform:translate(993.8px,488px)}80.220%{transform:translate(1011.9px,488px)}81.319%{transform:translate(1011.9px,506px)}82.418%{transform:translate(1011.9px,524px)}83.516%{transform:translate(1011.9px,542px)}100%{transform:translate(1011.9px,542px)}}
+.segment{animation:slither 12.000s linear infinite both}
+@keyframes bite{0%{opacity:1}1%{opacity:.13}96%{opacity:.13}100%{opacity:1}}
+.food{animation:bite 12.000s linear infinite}
+}
+</style>
+<rect width="1100" height="658" rx="26" fill="var(--bg)"/>
+<text class="label" x="46" y="48">GITHUB ACTIVITY</text>
+<text x="1054" y="48" text-anchor="end">YEAR THROUGH 30 DEC 2026</text>
+<path d="M46 165H1054M46 410H1054" stroke="var(--line)" stroke-width="2"/>
+<text class="label" x="46" y="205">DAILY CONTRIBUTIONS</text>
+<text class="label" x="46" y="462">CONTRIBUTION SNAKE</text>
+<text x="1054" y="462" text-anchor="end">MORE</text>
+<text class="number" x="46" y="115">25</text><text x="46" y="144">Contributions</text>
+<text class="number" x="321" y="115">11</text><text x="321" y="144">Active days</text>
+<text class="number" x="582" y="115">5d</text><text x="582" y="144">Longest streak</text>
+<text class="number" x="851" y="115">7</text><text x="851" y="144">Best day</text>
+<text x="865" y="462" text-anchor="end">LESS</text>
+<rect x="880" y="447" width="16" height="16" rx="4" fill="var(--base)"/>
+<rect x="902" y="447" width="16" height="16" rx="4" fill="#ffb48d"/>
+<rect x="924" y="447" width="16" height="16" rx="4" fill="#ff8452"/>
+<rect x="946" y="447" width="16" height="16" rx="4" fill="#ff5429"/>
+<rect x="968" y="447" width="16" height="16" rx="4" fill="#df3416"/>
+<g transform="translate(1052.9 246.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="1011.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1034.8 247.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1016.8 249.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(998.7 250.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(980.6 251.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(962.5 252.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(944.5 254.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(926.4 255.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(908.3 256.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="867.3" y="636">Nov</text>
+<g transform="translate(890.2 257.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(872.2 258.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(854.1 260.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(836.0 261.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(817.9 262.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:7.912s" x="776.9" y="488" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(799.9 263.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(781.8 265.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(763.7 266.4)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v45l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -44)"/></g>
+<rect class="food" style="animation-delay:5.934s" x="722.7" y="488" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(745.6 267.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="704.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(727.6 268.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(709.5 270.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(691.4 271.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(673.3 272.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(655.3 273.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(637.2 275.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(619.1 276.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(601.0 277.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(583.0 278.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(564.9 280.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(546.8 281.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(528.7 282.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(510.7 283.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(492.6 285.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(474.5 286.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(456.4 287.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(438.4 288.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(420.3 289.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(402.2 291.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(384.1 292.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(366.1 293.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(348.0 294.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(329.9 296.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(311.8 297.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(293.8 298.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(275.7 299.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="234.7" y="636">Mar</text>
+<g transform="translate(257.6 301.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(239.5 302.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(221.5 303.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(203.4 304.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="162.4" y="636">Feb</text>
+<g transform="translate(185.3 306.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(167.2 307.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(149.2 308.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(131.1 309.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(113.0 311.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1043.9 256.5)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:9.758s" x="1011.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(1025.8 257.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1007.8 259.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(989.7 260.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(971.6 261.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(953.5 262.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(935.5 264.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(917.4 265.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(899.3 266.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(881.2 267.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(863.2 268.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(845.1 270.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(827.0 271.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(808.9 272.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:7.780s" x="776.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(790.9 273.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(772.8 275.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(754.7 276.4)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:5.802s" x="722.7" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(736.6 277.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="704.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(718.6 278.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(700.5 280.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(682.4 281.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(664.3 282.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(646.3 283.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(628.2 285.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(610.1 286.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(592.0 287.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(574.0 288.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(555.9 290.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(537.8 291.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(519.7 292.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(501.7 293.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="469.7" y="636">Jun</text>
+<g transform="translate(483.6 295.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(465.5 296.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(447.4 297.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(429.4 298.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(411.3 299.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(393.2 301.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(375.1 302.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(357.1 303.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(339.0 304.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(320.9 306.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(302.8 307.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(284.8 308.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(266.7 309.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(248.6 311.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(230.5 312.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(212.5 313.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(194.4 314.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(176.3 316.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(158.2 317.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(140.2 318.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(122.1 319.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(104.0 321.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1034.9 266.5)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:9.890s" x="1011.9" y="524" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(1016.8 267.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(998.8 269.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(980.7 270.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(962.6 271.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="939.6" y="636">Dec</text>
+<g transform="translate(944.5 272.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(926.5 274.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(908.4 275.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(890.3 276.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(872.2 277.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(854.2 278.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(836.1 280.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(818.0 281.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(799.9 282.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="776.9" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(781.9 283.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(763.8 285.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(745.7 286.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="722.7" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(727.6 287.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="704.6" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="704.6" y="636">Sep</text>
+<g transform="translate(709.6 288.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(691.5 290.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(673.4 291.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(655.3 292.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(637.3 293.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(619.2 295.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(601.1 296.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(583.0 297.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(565.0 298.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(546.9 300.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(528.8 301.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(510.7 302.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(492.7 303.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(474.6 305.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(456.5 306.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(438.4 307.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(420.4 308.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(402.3 309.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(384.2 311.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(366.1 312.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(348.1 313.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(330.0 314.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(311.9 316.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(293.8 317.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(275.8 318.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(257.7 319.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(239.6 321.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(221.5 322.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(203.5 323.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(185.4 324.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(167.3 326.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(149.2 327.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(131.2 328.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(113.1 329.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(95.0 331.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1025.9 276.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="1011.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(1007.8 277.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(989.8 279.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(971.7 280.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(953.6 281.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(935.5 282.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(917.5 284.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(899.4 285.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(881.3 286.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(863.2 287.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(845.2 288.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(827.1 290.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(809.0 291.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(790.9 292.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="776.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(772.9 293.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(754.8 295.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(736.7 296.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="722.7" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(718.6 297.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="704.6" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(700.6 298.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(682.5 300.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(664.4 301.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(646.3 302.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(628.3 303.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(610.2 305.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(592.1 306.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(574.0 307.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(556.0 308.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="542.0" y="636">Jul</text>
+<g transform="translate(537.9 310.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(519.8 311.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(501.7 312.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(483.7 313.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(465.6 315.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(447.5 316.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(429.4 317.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(411.4 318.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(393.3 319.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(375.2 321.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(357.1 322.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(339.1 323.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(321.0 324.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="307.0" y="636">Apr</text>
+<g transform="translate(302.9 326.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(284.8 327.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(266.8 328.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(248.7 329.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(230.6 331.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(212.5 332.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(194.5 333.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(176.4 334.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(158.3 336.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(140.2 337.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(122.2 338.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(104.1 339.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(86.0 341.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(998.8 287.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(980.8 289.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(962.7 290.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(944.6 291.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(926.5 292.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(908.5 294.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(890.4 295.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(872.3 296.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(854.2 297.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(836.2 298.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(818.1 300.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(800.0 301.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(781.9 302.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="776.9" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="776.9" y="636">Oct</text>
+<g transform="translate(763.9 303.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(745.8 305.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(727.7 306.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="722.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(709.6 307.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:4.747s" x="704.6" y="560" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(691.6 308.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(673.5 310.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(655.4 311.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(637.3 312.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(619.3 313.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(601.2 315.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(583.1 316.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(565.0 317.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(547.0 318.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(528.9 320.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(510.8 321.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(492.7 322.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(474.7 323.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(456.6 325.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(438.5 326.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(420.4 327.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(402.4 328.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(384.3 329.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(366.2 331.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(348.1 332.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(330.1 333.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(312.0 334.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(293.9 336.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(275.8 337.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(257.8 338.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(239.7 339.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(221.6 341.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(203.5 342.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(185.5 343.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(167.4 344.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(149.3 346.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(131.2 347.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(113.2 348.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(95.1 349.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(77.0 351.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="72.0" y="636">Jan</text>
+<g transform="translate(989.8 297.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(971.8 299.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(953.7 300.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(935.6 301.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(917.5 302.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(899.5 304.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(881.4 305.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(863.3 306.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(845.2 307.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(827.2 308.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(809.1 310.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(791.0 311.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(772.9 312.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="776.9" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(754.9 313.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="758.9" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(736.8 315.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(718.7 316.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="722.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(700.6 317.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v75l-8 9 -16 1.1Z"/><path fill="#ff5429" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -74)"/></g>
+<rect class="food" style="animation-delay:4.879s" x="704.6" y="578" width="15" height="15" rx="4" fill="#ff5429"/>
+<g transform="translate(682.6 318.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(664.5 320.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(646.4 321.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(628.3 322.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(610.3 323.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(592.2 325.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(574.1 326.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(556.0 327.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(538.0 328.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(519.9 330.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(501.8 331.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(483.7 332.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(465.7 333.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(447.6 335.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(429.5 336.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(411.4 337.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(393.4 338.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(375.3 339.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="379.3" y="636">May</text>
+<g transform="translate(357.2 341.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(339.1 342.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(321.1 343.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(303.0 344.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(284.9 346.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(266.8 347.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(248.8 348.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(230.7 349.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(212.6 351.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(194.5 352.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(176.5 353.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(158.4 354.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(140.3 356.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(122.2 357.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(104.2 358.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(86.1 359.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(68.0 361.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(980.8 307.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="993.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(962.8 309.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="975.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(944.7 310.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="957.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(926.6 311.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="939.6" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(908.5 312.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="921.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(890.5 314.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="903.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(872.4 315.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="885.4" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(854.3 316.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="867.3" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(836.2 317.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="849.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(818.2 318.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="831.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(800.1 320.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="813.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(782.0 321.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="795.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(763.9 322.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
+<rect class="food" style="animation-delay:7.121s" x="776.9" y="596" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(745.9 323.9)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v66l-8 9 -16 1.1Z"/><path fill="#ff8452" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -65)"/></g>
+<rect class="food" style="animation-delay:6.989s" x="758.9" y="596" width="15" height="15" rx="4" fill="#ff8452"/>
+<g transform="translate(727.8 325.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="740.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(709.7 326.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="722.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(691.6 327.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v92l-8 9 -16 1.1Z"/><path fill="#df3416" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -91)"/></g>
+<rect class="food" style="animation-delay:5.011s" x="704.6" y="596" width="15" height="15" rx="4" fill="#df3416"/>
+<g transform="translate(673.6 328.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="686.6" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(655.5 330.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="668.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(637.4 331.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="650.4" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(619.3 332.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="632.3" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(601.3 333.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="614.3" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<text x="614.3" y="636">Aug</text>
+<g transform="translate(583.2 335.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="596.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(565.1 336.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="578.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(547.0 337.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="560.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(529.0 338.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="542.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(510.9 340.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="523.9" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(492.8 341.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="505.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(474.7 342.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="487.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(456.7 343.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="469.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(438.6 345.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="451.6" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(420.5 346.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="433.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(402.4 347.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="415.4" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(384.4 348.7)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="397.4" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(366.3 349.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="379.3" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(348.2 351.2)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="361.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(330.1 352.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="343.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(312.1 353.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="325.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(294.0 354.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="307.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(275.9 356.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="288.9" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(257.8 357.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="270.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(239.8 358.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="252.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(221.7 359.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="234.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(203.6 361.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="216.6" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(185.5 362.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="198.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(167.5 363.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="180.5" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(149.4 364.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="162.4" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(131.3 366.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="144.3" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(113.2 367.3)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="126.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(95.2 368.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="108.2" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(77.1 369.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="90.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g transform="translate(59.0 371.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="72.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
+<g class="segment" transform="translate(650.4 542)" style="animation-delay:0.791s"><rect width="16" height="16" rx="5" opacity="0.22"/>
+</g>
+<g class="segment" transform="translate(668.5 542)" style="animation-delay:0.659s"><rect width="16" height="16" rx="5" opacity="0.35"/>
+</g>
+<g class="segment" transform="translate(686.6 542)" style="animation-delay:0.527s"><rect width="16" height="16" rx="5" opacity="0.48"/>
+</g>
+<g class="segment" transform="translate(704.6 542)" style="animation-delay:0.396s"><rect width="16" height="16" rx="5" opacity="0.61"/>
+</g>
+<g class="segment" transform="translate(704.6 560)" style="animation-delay:0.264s"><rect width="16" height="16" rx="5" opacity="0.74"/>
+</g>
+<g class="segment" transform="translate(704.6 578)" style="animation-delay:0.132s"><rect width="16" height="16" rx="5" opacity="0.87"/>
+</g>
+<g class="segment" transform="translate(704.6 596)" style="animation-delay:0.000s"><rect width="16" height="16" rx="5" opacity="1.00"/>
+<path d="M5 5h2m3 0h2" stroke="var(--bg)" stroke-width="3"/>
+</g>
+</svg>
