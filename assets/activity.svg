@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 658" width="1100" height="658">
-<title>Ibrahim Alemi · 25 contributions on 11 days · GitHub's yearly calendar ending 2026-12-30</title>
+<title>Ibrahim Alemi · 25 contributions on 10 days · GitHub's yearly calendar ending 2026-12-29</title>
 <style>
 svg{--bg:#101116;--fg:#fcf7ef;--muted:#b2b2be;--line:#30313b;--base:#272934;--edge:#171921;--orange:#ff6843;--snake:#54eddb}
 @media(prefers-color-scheme:light){svg{--bg:#f5f4f0;--fg:#15151a;--muted:#52535c;--line:#d6d4cf;--base:#deddd8;--edge:#bcbab7;--orange:#c23a15;--snake:#00776e}}
@@ -8,7 +8,7 @@ text{font:600 19px monospace;fill:var(--muted)}
 .number{font:700 49px Arial,sans-serif;fill:var(--fg)}
 .segment{fill:var(--snake)}
 @media(prefers-reduced-motion:no-preference){
-@keyframes slither{0.000%{transform:translate(72.0px,542px)}1.099%{transform:translate(90.1px,542px)}2.198%{transform:translate(108.2px,542px)}3.297%{transform:translate(126.2px,542px)}4.396%{transform:translate(144.3px,542px)}5.495%{transform:translate(162.4px,542px)}6.593%{transform:translate(180.5px,542px)}7.692%{transform:translate(198.5px,542px)}8.791%{transform:translate(216.6px,542px)}9.890%{transform:translate(234.7px,542px)}10.989%{transform:translate(252.8px,542px)}12.088%{transform:translate(270.8px,542px)}13.187%{transform:translate(288.9px,542px)}14.286%{transform:translate(307.0px,542px)}15.385%{transform:translate(325.1px,542px)}16.484%{transform:translate(343.1px,542px)}17.582%{transform:translate(361.2px,542px)}18.681%{transform:translate(379.3px,542px)}19.780%{transform:translate(397.4px,542px)}20.879%{transform:translate(415.4px,542px)}21.978%{transform:translate(433.5px,542px)}23.077%{transform:translate(451.6px,542px)}24.176%{transform:translate(469.7px,542px)}25.275%{transform:translate(487.7px,542px)}26.374%{transform:translate(505.8px,542px)}27.473%{transform:translate(523.9px,542px)}28.571%{transform:translate(542.0px,542px)}29.670%{transform:translate(560.0px,542px)}30.769%{transform:translate(578.1px,542px)}31.868%{transform:translate(596.2px,542px)}32.967%{transform:translate(614.3px,542px)}34.066%{transform:translate(632.3px,542px)}35.165%{transform:translate(650.4px,542px)}36.264%{transform:translate(668.5px,542px)}37.363%{transform:translate(686.6px,542px)}38.462%{transform:translate(704.6px,542px)}39.560%{transform:translate(704.6px,560px)}40.659%{transform:translate(704.6px,578px)}41.758%{transform:translate(704.6px,596px)}42.857%{transform:translate(722.7px,596px)}43.956%{transform:translate(722.7px,578px)}45.055%{transform:translate(722.7px,560px)}46.154%{transform:translate(722.7px,542px)}47.253%{transform:translate(722.7px,524px)}48.352%{transform:translate(722.7px,506px)}49.451%{transform:translate(722.7px,488px)}50.549%{transform:translate(740.8px,488px)}51.648%{transform:translate(758.9px,488px)}52.747%{transform:translate(758.9px,506px)}53.846%{transform:translate(758.9px,524px)}54.945%{transform:translate(758.9px,542px)}56.044%{transform:translate(758.9px,560px)}57.143%{transform:translate(758.9px,578px)}58.242%{transform:translate(758.9px,596px)}59.341%{transform:translate(776.9px,596px)}60.440%{transform:translate(776.9px,578px)}61.538%{transform:translate(776.9px,560px)}62.637%{transform:translate(776.9px,542px)}63.736%{transform:translate(776.9px,524px)}64.835%{transform:translate(776.9px,506px)}65.934%{transform:translate(776.9px,488px)}67.033%{transform:translate(795.0px,488px)}68.132%{transform:translate(813.1px,488px)}69.231%{transform:translate(831.2px,488px)}70.330%{transform:translate(849.2px,488px)}71.429%{transform:translate(867.3px,488px)}72.527%{transform:translate(885.4px,488px)}73.626%{transform:translate(903.5px,488px)}74.725%{transform:translate(921.5px,488px)}75.824%{transform:translate(939.6px,488px)}76.923%{transform:translate(957.7px,488px)}78.022%{transform:translate(975.8px,488px)}79.121%{transform:translate(993.8px,488px)}80.220%{transform:translate(1011.9px,488px)}81.319%{transform:translate(1011.9px,506px)}82.418%{transform:translate(1011.9px,524px)}83.516%{transform:translate(1011.9px,542px)}100%{transform:translate(1011.9px,542px)}}
+@keyframes slither{0.000%{transform:translate(72.0px,542px)}1.124%{transform:translate(90.1px,542px)}2.247%{transform:translate(108.2px,542px)}3.371%{transform:translate(126.2px,542px)}4.494%{transform:translate(144.3px,542px)}5.618%{transform:translate(162.4px,542px)}6.742%{transform:translate(180.5px,542px)}7.865%{transform:translate(198.5px,542px)}8.989%{transform:translate(216.6px,542px)}10.112%{transform:translate(234.7px,542px)}11.236%{transform:translate(252.8px,542px)}12.360%{transform:translate(270.8px,542px)}13.483%{transform:translate(288.9px,542px)}14.607%{transform:translate(307.0px,542px)}15.730%{transform:translate(325.1px,542px)}16.854%{transform:translate(343.1px,542px)}17.978%{transform:translate(361.2px,542px)}19.101%{transform:translate(379.3px,542px)}20.225%{transform:translate(397.4px,542px)}21.348%{transform:translate(415.4px,542px)}22.472%{transform:translate(433.5px,542px)}23.596%{transform:translate(451.6px,542px)}24.719%{transform:translate(469.7px,542px)}25.843%{transform:translate(487.7px,542px)}26.966%{transform:translate(505.8px,542px)}28.090%{transform:translate(523.9px,542px)}29.213%{transform:translate(542.0px,542px)}30.337%{transform:translate(560.0px,542px)}31.461%{transform:translate(578.1px,542px)}32.584%{transform:translate(596.2px,542px)}33.708%{transform:translate(614.3px,542px)}34.831%{transform:translate(632.3px,542px)}35.955%{transform:translate(650.4px,542px)}37.079%{transform:translate(668.5px,542px)}38.202%{transform:translate(686.6px,542px)}39.326%{transform:translate(704.6px,542px)}40.449%{transform:translate(704.6px,560px)}41.573%{transform:translate(704.6px,578px)}42.697%{transform:translate(704.6px,596px)}43.820%{transform:translate(722.7px,596px)}44.944%{transform:translate(722.7px,578px)}46.067%{transform:translate(722.7px,560px)}47.191%{transform:translate(722.7px,542px)}48.315%{transform:translate(722.7px,524px)}49.438%{transform:translate(722.7px,506px)}50.562%{transform:translate(722.7px,488px)}51.685%{transform:translate(740.8px,488px)}52.809%{transform:translate(758.9px,488px)}53.933%{transform:translate(758.9px,506px)}55.056%{transform:translate(758.9px,524px)}56.180%{transform:translate(758.9px,542px)}57.303%{transform:translate(758.9px,560px)}58.427%{transform:translate(758.9px,578px)}59.551%{transform:translate(758.9px,596px)}60.674%{transform:translate(776.9px,596px)}61.798%{transform:translate(776.9px,578px)}62.921%{transform:translate(776.9px,560px)}64.045%{transform:translate(776.9px,542px)}65.169%{transform:translate(776.9px,524px)}66.292%{transform:translate(776.9px,506px)}67.416%{transform:translate(795.0px,506px)}68.539%{transform:translate(813.1px,506px)}69.663%{transform:translate(831.2px,506px)}70.787%{transform:translate(849.2px,506px)}71.910%{transform:translate(867.3px,506px)}73.034%{transform:translate(885.4px,506px)}74.157%{transform:translate(903.5px,506px)}75.281%{transform:translate(921.5px,506px)}76.404%{transform:translate(939.6px,506px)}77.528%{transform:translate(957.7px,506px)}78.652%{transform:translate(975.8px,506px)}79.775%{transform:translate(993.8px,506px)}80.899%{transform:translate(1011.9px,506px)}82.022%{transform:translate(1011.9px,524px)}83.146%{transform:translate(1011.9px,542px)}100%{transform:translate(1011.9px,542px)}}
 .segment{animation:slither 12.000s linear infinite both}
 @keyframes bite{0%{opacity:1}1%{opacity:.13}96%{opacity:.13}100%{opacity:1}}
 .food{animation:bite 12.000s linear infinite}
@@ -16,13 +16,13 @@ text{font:600 19px monospace;fill:var(--muted)}
 </style>
 <rect width="1100" height="658" rx="26" fill="var(--bg)"/>
 <text class="label" x="46" y="48">GITHUB ACTIVITY</text>
-<text x="1054" y="48" text-anchor="end">YEAR THROUGH 30 DEC 2026</text>
+<text x="1054" y="48" text-anchor="end">YEAR THROUGH 29 DEC 2026</text>
 <path d="M46 165H1054M46 410H1054" stroke="var(--line)" stroke-width="2"/>
 <text class="label" x="46" y="205">DAILY CONTRIBUTIONS</text>
 <text class="label" x="46" y="462">CONTRIBUTION SNAKE</text>
 <text x="1054" y="462" text-anchor="end">MORE</text>
 <text class="number" x="46" y="115">25</text><text x="46" y="144">Contributions</text>
-<text class="number" x="321" y="115">11</text><text x="321" y="144">Active days</text>
+<text class="number" x="321" y="115">10</text><text x="321" y="144">Active days</text>
 <text class="number" x="582" y="115">5d</text><text x="582" y="144">Longest streak</text>
 <text class="number" x="851" y="115">7</text><text x="851" y="144">Best day</text>
 <text x="865" y="462" text-anchor="end">LESS</text>
@@ -58,14 +58,14 @@ text{font:600 19px monospace;fill:var(--muted)}
 <rect  x="813.1" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(836.0 261.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="795.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
-<g transform="translate(817.9 262.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:7.912s" x="776.9" y="488" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(817.9 262.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
+<rect  x="776.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(799.9 263.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="758.9" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(781.8 265.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="740.8" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(763.7 266.4)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v45l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -44)"/></g>
-<rect class="food" style="animation-delay:5.934s" x="722.7" y="488" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:6.067s" x="722.7" y="488" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(745.6 267.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="704.6" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(727.6 268.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -141,7 +141,7 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(113.0 311.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="72.0" y="488" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(1043.9 256.5)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:9.758s" x="1011.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:9.708s" x="1011.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(1025.8 257.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="993.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(1007.8 259.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -167,13 +167,13 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(827.0 271.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="795.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(808.9 272.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:7.780s" x="776.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:7.955s" x="776.9" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(790.9 273.9)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="758.9" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(772.8 275.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="740.8" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(754.7 276.4)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:5.802s" x="722.7" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:5.933s" x="722.7" y="506" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(736.6 277.6)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="704.6" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(718.6 278.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -248,7 +248,7 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(104.0 321.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="72.0" y="506" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(1034.9 266.5)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:9.890s" x="1011.9" y="524" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:9.843s" x="1011.9" y="524" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(1016.8 267.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="993.8" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(998.8 269.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -355,8 +355,6 @@ text{font:600 19px monospace;fill:var(--muted)}
 <rect  x="90.1" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(95.0 331.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="72.0" y="524" width="15" height="15" rx="4" fill="var(--base)"/>
-<g transform="translate(1025.9 276.5)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
-<rect  x="1011.9" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(1007.8 277.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="993.8" y="542" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(989.8 279.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -497,7 +495,7 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(727.7 306.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="722.7" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(709.6 307.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:4.747s" x="704.6" y="560" width="15" height="15" rx="4" fill="#ffb48d"/>
+<rect class="food" style="animation-delay:4.854s" x="704.6" y="560" width="15" height="15" rx="4" fill="#ffb48d"/>
 <g transform="translate(691.6 308.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="686.6" y="560" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(673.5 310.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -602,7 +600,7 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(718.7 316.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="722.7" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(700.6 317.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v75l-8 9 -16 1.1Z"/><path fill="#ff5429" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -74)"/></g>
-<rect class="food" style="animation-delay:4.879s" x="704.6" y="578" width="15" height="15" rx="4" fill="#ff5429"/>
+<rect class="food" style="animation-delay:4.989s" x="704.6" y="578" width="15" height="15" rx="4" fill="#ff5429"/>
 <g transform="translate(682.6 318.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="686.6" y="578" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(664.5 320.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -699,15 +697,15 @@ text{font:600 19px monospace;fill:var(--muted)}
 <g transform="translate(782.0 321.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="795.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(763.9 322.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v31l-8 9 -16 1.1Z"/><path fill="#ffb48d" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -30)"/></g>
-<rect class="food" style="animation-delay:7.121s" x="776.9" y="596" width="15" height="15" rx="4" fill="#ffb48d"/>
-<g transform="translate(745.9 323.9)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v66l-8 9 -16 1.1Z"/><path fill="#ff8452" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -65)"/></g>
-<rect class="food" style="animation-delay:6.989s" x="758.9" y="596" width="15" height="15" rx="4" fill="#ff8452"/>
+<rect class="food" style="animation-delay:7.281s" x="776.9" y="596" width="15" height="15" rx="4" fill="#ffb48d"/>
+<g transform="translate(745.9 323.9)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v75l-8 9 -16 1.1Z"/><path fill="#ff5429" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -74)"/></g>
+<rect class="food" style="animation-delay:7.146s" x="758.9" y="596" width="15" height="15" rx="4" fill="#ff5429"/>
 <g transform="translate(727.8 325.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="740.8" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(709.7 326.4)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="722.7" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(691.6 327.6)"><path fill="#af331c" d="M-8 9l16 -1.1 8 -9v92l-8 9 -16 1.1Z"/><path fill="#df3416" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -91)"/></g>
-<rect class="food" style="animation-delay:5.011s" x="704.6" y="596" width="15" height="15" rx="4" fill="#df3416"/>
+<rect class="food" style="animation-delay:5.124s" x="704.6" y="596" width="15" height="15" rx="4" fill="#df3416"/>
 <g transform="translate(673.6 328.8)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="686.6" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(655.5 330.1)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
@@ -779,19 +777,19 @@ text{font:600 19px monospace;fill:var(--muted)}
 <rect  x="90.1" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
 <g transform="translate(59.0 371.0)"><path fill="var(--edge)" d="M-8 9l16 -1.1 8 -9v5l-8 9 -16 1.1Z"/><path fill="var(--base)" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 -4)"/></g>
 <rect  x="72.0" y="596" width="15" height="15" rx="4" fill="var(--base)"/>
-<g class="segment" transform="translate(650.4 542)" style="animation-delay:0.791s"><rect width="16" height="16" rx="5" opacity="0.22"/>
+<g class="segment" transform="translate(632.3 542)" style="animation-delay:0.809s"><rect width="16" height="16" rx="5" opacity="0.22"/>
 </g>
-<g class="segment" transform="translate(668.5 542)" style="animation-delay:0.659s"><rect width="16" height="16" rx="5" opacity="0.35"/>
+<g class="segment" transform="translate(650.4 542)" style="animation-delay:0.674s"><rect width="16" height="16" rx="5" opacity="0.35"/>
 </g>
-<g class="segment" transform="translate(686.6 542)" style="animation-delay:0.527s"><rect width="16" height="16" rx="5" opacity="0.48"/>
+<g class="segment" transform="translate(668.5 542)" style="animation-delay:0.539s"><rect width="16" height="16" rx="5" opacity="0.48"/>
 </g>
-<g class="segment" transform="translate(704.6 542)" style="animation-delay:0.396s"><rect width="16" height="16" rx="5" opacity="0.61"/>
+<g class="segment" transform="translate(686.6 542)" style="animation-delay:0.404s"><rect width="16" height="16" rx="5" opacity="0.61"/>
 </g>
-<g class="segment" transform="translate(704.6 560)" style="animation-delay:0.264s"><rect width="16" height="16" rx="5" opacity="0.74"/>
+<g class="segment" transform="translate(704.6 542)" style="animation-delay:0.270s"><rect width="16" height="16" rx="5" opacity="0.74"/>
 </g>
-<g class="segment" transform="translate(704.6 578)" style="animation-delay:0.132s"><rect width="16" height="16" rx="5" opacity="0.87"/>
+<g class="segment" transform="translate(704.6 560)" style="animation-delay:0.135s"><rect width="16" height="16" rx="5" opacity="0.87"/>
 </g>
-<g class="segment" transform="translate(704.6 596)" style="animation-delay:0.000s"><rect width="16" height="16" rx="5" opacity="1.00"/>
+<g class="segment" transform="translate(704.6 578)" style="animation-delay:0.000s"><rect width="16" height="16" rx="5" opacity="1.00"/>
 <path d="M5 5h2m3 0h2" stroke="var(--bg)" stroke-width="3"/>
 </g>
 </svg>
