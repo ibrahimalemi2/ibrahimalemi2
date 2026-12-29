@@ -84,10 +84,11 @@ text{{font:600 19px monospace;fill:var(--muted)}}
     # Draw the back row first so the front faces correctly occlude it.
     for (i,j), (day,n) in sorted(days.items(),key=lambda item:(item[0][1],-item[0][0])):
         col = colors[1+min(3, int((n-1)*4/peak))] if n else colors[0]
-        x, y = 113+i*dx-j*9, 311-i*1.24+j*10
-        h = round(85*(n/peak)**.65)+7 if n else 5
-        side = '#af331c' if n else 'var(--edge)'
-        svg.append(f'<g transform="translate({x:.1f} {y:.1f})"><path fill="{side}" d="M-8 9l16 -1.1 8 -9v{h}l-8 9 -16 1.1Z"/><path fill="{col}" d="M0 -1l16 -1.1 -8 9 -16 1.1Z" transform="translate(0 {-h+1})"/></g>')
+        x, y = 113+i*dx-j*9, 321-i*.98+j*10
+        h = round(84*(n/peak)**.65)+7 if n else 5
+        side = '#bd3d1d' if n else 'var(--edge)'
+        bevel = '#81220f' if n else 'var(--edge)' 
+        svg.append(f'<g transform="translate({x:.1f} {y-h:.1f})"><path fill="{side}" d="M-8 9l16 -1.1v{h}l-16 1.1Z"/><path fill="{bevel}" d="M8 7.9l8 -9v{h}l-8 9Z"/><path fill="{col}" d="M0 0l16 -1.1 -8 9 -16 1.1Z"/></g>')
         eat = f'class="food" style="animation-delay:{step*route.index((i,j)):.3f}s"' if n else ''
         svg.append(f'<rect {eat} x="{72+i*dx:.1f}" y="{488+j*18}" width="15" height="15" rx="4" fill="{col}"/>')
         if day.day == 1 and i <= len(weeks)-3:
