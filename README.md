@@ -2,32 +2,38 @@
 
 **[Portfolio](https://ibrahim-alemi.netlify.app/)** · [Case studies](https://ibrahim-alemi.netlify.app/#projects) · [Download CV](https://ibrahim-alemi.netlify.app/Ibrahim-CV.pdf) · [Email me](mailto:ibrahimalemi2@gmail.com)
 
-I’m Ibrahim, a computer science student at the **University of Haripur**. I build web apps with React, TypeScript, PHP and SQL. I like working through the details that make an app useful, like how to split a dinner bill when one roommate is away.
+I’m Ibrahim, a computer science student at the **University of Haripur**. I build web apps with React, TypeScript, PHP and SQL. I like working through the details that make an app useful, like who should pay for dinner when one roommate is away.
 
 ## Selected work
 
-### [Hostel Mess & Expense Splitter](https://github.com/ibrahimalemi2/expense_splitter)
+<a href="https://expensesplitter-zeta.vercel.app/"><img src="./assets/meal-club.svg" width="100%" alt="Meal Club, a hostel expense splitter. Split each meal among the roommates who ate together. Open the app."></a>
 
-Roommates can log meals, mark who was home and settle up at the end of a cycle. Marking someone as away leaves them out of new meal splits by default.
+**[Meal Club](https://expensesplitter-zeta.vercel.app/)** · React, Node.js, Express, SQLite · Joining a group requires an invitation.
 
-`React` `Node.js` `Express` `SQLite` · [Open app](https://expensesplitter-zeta.vercel.app/) · [Read the setup guide](https://github.com/ibrahimalemi2/expense_splitter#readme)
+<a href="https://roshana-nine.vercel.app/"><img src="./assets/roshna-volt.svg" width="100%" alt="Roshna Volt. Browse switches and sockets in English or Dari and preview finishes in a room."></a>
 
-### [Roshna Volt](https://github.com/ibrahimalemi2/roshana)
+**[Roshna Volt](https://roshana-nine.vercel.app/)** · React, TypeScript, Tailwind CSS · [Source code](https://github.com/ibrahimalemi2/roshana) · [Case study](https://ibrahim-alemi.netlify.app/roshna.html)
 
-I built a catalogue in English and Dari for architectural switches and sockets. Visitors can compare finishes, see fittings in a room and ask about a product through WhatsApp.
+<a href="https://ibrahim-alemi.netlify.app/gym.html#renew"><img src="./assets/gymflex.svg" width="100%" alt="GymFlex. Try renewing an expired membership and checking the same member in twice."></a>
 
-`React` `TypeScript` `Tailwind CSS` · [Live catalogue](https://roshana-nine.vercel.app/) · [Explore the case study](https://ibrahim-alemi.netlify.app/roshna.html)
+**[GymFlex](https://ibrahim-alemi.netlify.app/gym.html)** · JavaScript, PHP, MySQL · [Try the check-in simulation](https://ibrahim-alemi.netlify.app/gym.html#renew)
 
-### [GymFlex](https://ibrahim-alemi.netlify.app/gym.html)
+## Technologies I use
 
-I built a dashboard for member registration, attendance and monthly payments. The case study includes a simulation where you can renew an expired membership and try checking in twice.
-
-`JavaScript` `PHP` `MySQL` · [Try the check-in simulation](https://ibrahim-alemi.netlify.app/gym.html#renew)
+<img src="./assets/stack.svg" width="100%" alt="Front end — React, TypeScript, JavaScript and Tailwind CSS. Back end — Node.js, PHP, MySQL and SQLite. Foundations — HTML, CSS, C++ and Git.">
 
 ## Behind the code
 
 - **Web development** — I interned at Coomax Solutions and SMC Tech, building responsive interfaces and integrating APIs.
 - **Languages and access** — I volunteered with Tarjimly, interpreting conversations for refugees and immigrants.
-- **Interface design** — I experiment with SVG, GSAP and ScrollTrigger. On [my portfolio](https://ibrahim-alemi.netlify.app/), move your pointer or tap the portrait to reveal the robot in the banner.
+- **Interface design** — I experiment with SVG, GSAP and ScrollTrigger. Move your pointer or tap my portrait on [my portfolio](https://ibrahim-alemi.netlify.app/) to reveal the robot.
 
-Want to discuss a project? [ibrahimalemi2@gmail.com](mailto:ibrahimalemi2@gmail.com)
+## GitHub activity
+
+<a href="https://github.com/ibrahimalemi2/ibrahimalemi2/actions/workflows/activity.yml"><img src="./assets/activity.svg" width="100%" alt="My yearly GitHub statistics, 3D contribution calendar and animated snake. View the daily refresh workflow."></a>
+
+The snake follows my contribution days. [See how I built it](https://github.com/ibrahimalemi2/ibrahimalemi2/blob/main/scripts/activity.py).
+
+---
+
+Have a project in mind? [ibrahimalemi2@gmail.com](mailto:ibrahimalemi2@gmail.com)
