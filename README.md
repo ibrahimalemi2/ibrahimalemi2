@@ -2,7 +2,7 @@
 
 **[Portfolio](https://ibrahim-alemi.netlify.app/)** · [Case studies](https://ibrahim-alemi.netlify.app/#projects) · [Download CV](https://ibrahim-alemi.netlify.app/Ibrahim-CV.pdf) · [Email me](mailto:ibrahimalemi2@gmail.com)
 
-I’m Ibrahim, a computer science student at the **University of Haripur**. I build web apps with React, TypeScript, PHP and SQL. I like working through the details that make an app useful, like who should pay for dinner when one roommate is away.
+I’m Ibrahim, a computer science student at the. I build web apps with React, TypeScript, PHP and SQL. I like working through the details that make an app useful, like who should pay for dinner when one roommate is away.
 
 ## Selected work
 
