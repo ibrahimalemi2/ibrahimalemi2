@@ -1,4 +1,4 @@
-<a href="https://ibrahim-alemi.netlify.app/"><img src="./assets/ibrahim-alemi.svg" width="100%" alt="Ibrahim Alemi — Full Stack Developer in Haripur, Pakistan. Visit my portfolio."></a>
+<a href="https://ibrahim-alemi.netlify.app/"><img src="./assets/ibrahim-alemi.svg" width="100%" alt="Ibrahim Alemi — Full Stack Developer in Pakistan. Visit my portfolio."></a>
 
 **[Portfolio](https://ibrahim-alemi.netlify.app/)** · [Case studies](https://ibrahim-alemi.netlify.app/#projects) · [Download CV](https://ibrahim-alemi.netlify.app/Ibrahim-CV.pdf) · [Email me](mailto:ibrahimalemi2@gmail.com)
 
